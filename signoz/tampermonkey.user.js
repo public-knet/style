@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         SigNoz
 // @namespace    https://github.com/public-knet/style
-// @version      1.1
+// @version      1.2
 // @description  SigNoz 스타일 변경
 // @author       한승룡
 // @icon         https://signoz.prod.knetbiz.com/favicon.ico
 // @updateURL    https://raw.githubusercontent.com/public-knet/style/main/signoz/tampermonkey.user.js
 // @downloadURL  https://raw.githubusercontent.com/public-knet/style/main/signoz/tampermonkey.user.js
-// @include      /^https:\/\/signoz\.prod\.knetbiz\.com.*$/
+// @include      /^https:\/\/signoz\.(?:prod|dev)\.knetbiz\.com.*$/
 // @grant        GM.xmlHttpRequest
 // @connect      raw.githubusercontent.com
 // ==/UserScript==
